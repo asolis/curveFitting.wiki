@@ -25,3 +25,6 @@ Draw a set of points by holding the left click and moving around the application
 Once the mouse click is released the set of points is approximated by the selected algorithm. 
 
 Toggle between the algorithms with Ctrl + C. 
+
+
+[[https://raw.githubusercontent.com/wiki/asolis/curveFitting/images/hello.png]]
